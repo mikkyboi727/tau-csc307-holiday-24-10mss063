@@ -13,5 +13,5 @@ A student profile screen with contact details and a light/dark mode switch.
 ## App 3: Personal Expense and Budget Tracker
 Track income and expenses, filter by type or category, and swipe to delete with undo. Data is kept only while the app is open.
 
-![App 3 screenshot 1](app3_expense_tracker/screenshots/Screenshot%202026-12-24%20021212.png)
+![App 3 screenshot 1](app3_expense_tracker/screenshots/Screenshot%202026-12-24%20021029.png)
 ![App 3 screenshot 2](app3_expense_tracker/screenshots/Screenshot%202026-12-24%20021247.png)
